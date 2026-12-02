@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "package": "@x12i/memorix-service",
+  "packageVersion": "3.23.0",
+  "npmUrl": "https://www.npmjs.com/package/@x12i/memorix-service",
+  "usageRepository": "https://github.com/x12i-sdk/memorix-service",
+  "sourceRepository": null,
+  "sourceCommit": null,
+  "sourcePackageDirectory": null,
+  "example": {
+    "title": "Load the package and list exports",
+    "entrypoint": "src/index.mjs",
+    "command": "npm start",
+    "requiresCredentials": false,
+    "validation": "pending",
+    "isolatedInstallation": true
+  },
+  "npmPackages": [
+    "@x12i/memorix-service"
+  ],
+  "publisher": "x12i-wire-agent"
+}
